@@ -1,0 +1,18 @@
+# External assets — cloned separately per README.md, not vendored here
+mujoco_menagerie/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# uv / venv
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
